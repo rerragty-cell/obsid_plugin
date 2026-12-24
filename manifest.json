@@ -1,0 +1,9 @@
+{
+  "id": "hackbit-sync",
+  "name": "Hackbit Sync",
+  "version": "0.7.0",
+  "minAppVersion": "1.5.0",
+  "description": "Синхронизация всего хранилища, права на папки и файлы, граф версий и GitLab.",
+  "author": "HACKBIT",
+  "isDesktopOnly": false
+}
